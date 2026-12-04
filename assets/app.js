@@ -47,7 +47,7 @@
     $$('.page').forEach(function (p) { p.hidden = p.id !== 'p-' + id; });
     body.dataset.page = id;
     body.dataset.sec = String(info.sec);
-    var tab = id === 'sources' || id === 'about' ? id : 'guide';
+    var tab = id === 'templates' || id === 'sources' || id === 'about' ? id : 'guide';
     if (tab === 'guide') lastGuide = id;
     $$('[data-nav]').forEach(function (a) {
       if (a.dataset.nav === id) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');

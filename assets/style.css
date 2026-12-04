@@ -196,6 +196,11 @@ body[data-level="expanded"] [data-tier="full"] { display: none; }
 .sources { list-style: none; margin: 18px 0 0; padding: 0; }
 .sources li { padding: 13px 0 13px 28px; text-indent: -28px; border-bottom: 1px solid var(--line); font-size: 15px; overflow-wrap: anywhere; }
 
+/* ---------- templates ---------- */
+.templates { list-style: none; margin: 18px 0 0; padding: 0; }
+.templates li { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; padding: 14px 0; border-bottom: 1px solid var(--line); }
+.templates .tpl-ctx { font-size: 14px; color: var(--muted); }
+
 /* ---------- about ---------- */
 .about { margin: 22px 0 0; padding: 31px 28px 26px; border: 1px solid var(--line); border-radius: 18px;
   background: linear-gradient(90deg, var(--s1) 0 25%, var(--s2) 25% 50%, var(--s3) 50% 75%, var(--s4) 75% 100%) top / 100% 5px no-repeat, #fff; overflow: hidden; }
